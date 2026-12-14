@@ -8,7 +8,7 @@ from user_backend.settings import settings
 
 engine = create_engine(
     "{}://{}:{}@{}:{}/{}".format(
-        "postgresql",
+        "postgresql+psycopg2",
         settings.DB_USER,
         settings.DB_PASSWORD,
         settings.DB_ADDR,
